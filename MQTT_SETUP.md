@@ -377,3 +377,12 @@ The listener is lightweight and efficient:
 3. **Permissions**: Run as non-root user (www-data)
 4. **Logs**: Rotate logs to prevent disk space issues
 5. **Updates**: Keep dependencies updated for security patches
+
+<!-- MQTT_HOST=mqtt.bmapsbd.com
+MQTT_PORT=443
+MQTT_AUTH_USERNAME=rilus
+MQTT_AUTH_PASSWORD=r1lu5
+MQTT_TLS_ENABLED=true
+MQTT_TLS_ALLOW_SELF_SIGNED_CERT=true
+MQTT_TLS_VERIFY_PEER=false
+MQTT_AUTO_RECONNECT_ENABLED=true -->
